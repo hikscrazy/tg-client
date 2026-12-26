@@ -1,0 +1,7 @@
+.gradle/
+build/
+local.properties
+*.apk
+# генерируются из TDLib во время сборки
+app/src/main/java/org/
+app/src/main/jniLibs/
